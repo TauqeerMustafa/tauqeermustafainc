@@ -174,7 +174,7 @@ export async function GET(request: Request) {
     );
 
     // Test official Qorlune line directly with this token
-    const qorluneDirect = await inspect("1433890589802290", "Qorlune Official (+1 711-091-5975)", token, visibleIds, wabaId);
+    const qorluneDirect = await inspect("1433890589802290", "Qorlune Official (+1 711-249-4712)", token, visibleIds, wabaId);
 
     slotsReport.push({
       slot: account.slot,

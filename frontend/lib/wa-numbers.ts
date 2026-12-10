@@ -29,7 +29,7 @@ export type WANumber = {
  */
 export const DEFAULT_QORLUNE_ID = "1433890589802290";
 export const DEFAULT_PRIMARY_ID = DEFAULT_QORLUNE_ID;
-export const DEFAULT_QORLUNE_DISPLAY = "+1 711-091-5975";
+export const DEFAULT_QORLUNE_DISPLAY = "+1 711-249-4712";
 
 /**
  * Line 2: Tauqeer Mustafa Direct Line (+92 335 6701199)
@@ -299,7 +299,7 @@ export const KNOWN_LINES: Record<string, LineIdentifier> = {
     canonicalId: DEFAULT_QORLUNE_ID,
     label: "Qorlune Official",
     flag: "🇺🇸",
-    displayNumber: "+1 711-091-5975",
+    displayNumber: "+1 711-249-4712",
   },
   line2: {
     lineKey: "line2",
@@ -313,35 +313,35 @@ export const KNOWN_LINES: Record<string, LineIdentifier> = {
     canonicalId: DEFAULT_QORLUNE_ID,
     label: "Qorlune Support",
     flag: "🇺🇸",
-    displayNumber: "+1 711-091-5975",
+    displayNumber: "+1 711-249-4712",
   },
   line4: {
     lineKey: "line4",
     canonicalId: DEFAULT_QORLUNE_ID,
     label: "Qorlune Direct",
     flag: "🇺🇸",
-    displayNumber: "+1 711-091-5975",
+    displayNumber: "+1 711-249-4712",
   },
   line5: {
     lineKey: "line5",
     canonicalId: DEFAULT_QORLUNE_ID,
     label: "Qorlune Operations",
     flag: "🇺🇸",
-    displayNumber: "+1 711-091-5975",
+    displayNumber: "+1 711-249-4712",
   },
   line6: {
     lineKey: "line6",
     canonicalId: DEFAULT_QORLUNE_ID,
     label: "Qorlune VIP",
     flag: "🇺🇸",
-    displayNumber: "+1 711-091-5975",
+    displayNumber: "+1 711-249-4712",
   },
   line7: {
     lineKey: "line7",
     canonicalId: DEFAULT_QORLUNE_ID,
     label: "Qorlune Global",
     flag: "🇺🇸",
-    displayNumber: "+1 711-091-5975",
+    displayNumber: "+1 711-249-4712",
   },
 };
 

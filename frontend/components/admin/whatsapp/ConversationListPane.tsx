@@ -177,7 +177,7 @@ export function ConversationListPane({
               {isTmi ? (typeof window !== "undefined" && window.location.hostname.includes("tech") ? "Qorlune Inbox" : "Qorlune Inbox") : "WhatsApp Inbox"}
             </h2>
             <p className="text-[11px] font-medium" style={{ color: "var(--adm-text-3)" }}>
-              {isTmi ? "+92 335 6701199 (Direct)" : "+1 711-091-5975 (Official)"}
+              {isTmi ? "+92 335 6701199 (Direct)" : "+1 711-249-4712 (Official)"}
             </p>
           </div>
         </div>
@@ -204,7 +204,7 @@ export function ConversationListPane({
               type="button"
               onClick={() => onDepartmentChange("line1")}
               className="flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-bold bg-blue-600 text-white shadow-sm"
-              title="Qorlune Official (qorlune.co.uk | +1 711-091-5975)"
+              title="Qorlune Official (qorlune.co.uk | +1 711-249-4712)"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
               <span>🇺🇸 Qorlune (+1 711)</span>

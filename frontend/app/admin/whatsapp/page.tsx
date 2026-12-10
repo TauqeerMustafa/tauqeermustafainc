@@ -273,7 +273,7 @@ function withSeenChannels(
       slot: 1,
       canSend: true,
       department: "general",
-      displayNumber: typeof window !== "undefined" && !window.location.hostname.includes("qorlune") ? "+92 335 6701199" : "+1 711-091-5975",
+      displayNumber: typeof window !== "undefined" && !window.location.hostname.includes("qorlune") ? "+92 335 6701199" : "+1 711-249-4712",
       error: null,
     });
   }
@@ -546,13 +546,13 @@ export default function AdminWhatsAppPage() {
                   }}
                 >
                   <Phone size={11} className="text-adm-blue" />
-                  {isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-091-5975")}
+                  {isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-249-4712")}
                 </span>
               </div>
               <p className="mt-0.5 text-xs" style={{ color: "var(--adm-text-3)" }}>
                 {isTmi
                   ? "Direct client inquiries & personal executive messaging desk for tauqeermustafa.com (+92 335 6701199)"
-                  : "Omnichannel enterprise messaging: Official Line (+1 711-091-5975)"}
+                  : "Omnichannel enterprise messaging: Official Line (+1 711-249-4712)"}
               </p>
             </div>
           </div>
@@ -642,7 +642,7 @@ export default function AdminWhatsAppPage() {
                   }}
                 >
                   <Briefcase size={12} />
-                  <span>{isTmi ? "Qorlune Official" : "Qorlune Official"} ({isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-091-5975")})</span>
+                  <span>{isTmi ? "Qorlune Official" : "Qorlune Official"} ({isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-249-4712")})</span>
                 </button>
                 <button
                   type="button"
@@ -657,7 +657,7 @@ export default function AdminWhatsAppPage() {
                   }}
                 >
                   <LifeBuoy size={12} />
-                  <span>Support Desk ({isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-091-5975")})</span>
+                  <span>Support Desk ({isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-249-4712")})</span>
                 </button>
                 <button
                   type="button"
@@ -672,7 +672,7 @@ export default function AdminWhatsAppPage() {
                   }}
                 >
                   <ShieldCheck size={12} />
-                  <span>Executive Desk ({isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-091-5975")})</span>
+                  <span>Executive Desk ({isTmi ? "+92 335 6701199" : (generalLine?.displayNumber || "+1 711-249-4712")})</span>
                 </button>
               </div>
             </div>
@@ -1517,7 +1517,7 @@ function ChatView({
               const isLine2 = conv.lineKey === "line2" || isTmi;
               const lineTheme = isLine2
                 ? { color: "#059669", dot: "bg-emerald-500", label: "🇵🇰 Qorlune Direct Desk (03356701199 / +92 335 6701199)" }
-                : { color: "#2563eb", dot: "bg-blue-500", label: "🇺🇸 Qorlune Official (+1 711-091-5975)" };
+                : { color: "#2563eb", dot: "bg-blue-500", label: "🇺🇸 Qorlune Official (+1 711-249-4712)" };
 
               return (
                 <>
@@ -2761,7 +2761,7 @@ function SendTab({
                   ? "Outbound messages will send from executive direct line (Line 3)"
                   : department === "support"
                   ? "Outbound messages will send from client support line"
-                  : isTmi ? "Outbound messages will send from Qorlune direct line +92 335 6701199" : "Outbound messages will send from official Qorlune line +1 711-091-5975"}
+                  : isTmi ? "Outbound messages will send from Qorlune direct line +92 335 6701199" : "Outbound messages will send from official Qorlune line +1 711-249-4712"}
               </p>
             </div>
           </div>
@@ -4914,7 +4914,7 @@ function StatsTab({ department = "general" }: { department?: "general" | "suppor
               ? "Message volume and traffic for Executive Line (Line 3)"
               : department === "support"
               ? "Message volume and traffic for Support Desk Line"
-              : "Message volume and traffic for Official Line (+1 711-091-5975)"}
+              : "Message volume and traffic for Official Line (+1 711-249-4712)"}
           </p>
         </div>
         <span
@@ -5590,7 +5590,7 @@ function PipelineTab({
           {department === "direct"
             ? "Line 3: Executive Desk"
             : department === "general"
-            ? "Official Line: +1 711-091-5975"
+            ? "Official Line: +1 711-249-4712"
             : "Line 2: Support Desk"}
         </span>
       </div>

@@ -252,7 +252,7 @@ export async function GET(request: Request) {
     qorluneItem.slot = 1;
     qorluneItem.label = "Qorlune Official (qorlune.co.uk)";
     qorluneItem.canSend = true;
-    if (!qorluneItem.displayNumber) qorluneItem.displayNumber = "+1 711-091-5975";
+    if (!qorluneItem.displayNumber) qorluneItem.displayNumber = "+1 711-249-4712";
     if (!qorluneItem.verifiedName) qorluneItem.verifiedName = "Qorlune";
     if (!qorluneItem.nameStatus) qorluneItem.nameStatus = "APPROVED";
     if (!qorluneItem.quality) qorluneItem.quality = "GREEN";
@@ -318,11 +318,11 @@ export async function GET(request: Request) {
     };
     const fallbackQorlune: WANumberInfo = {
       id: "1433890589802290",
-      label: "Qorlune Official (+1 711-091-5975)",
+      label: "Qorlune Official (+1 711-249-4712)",
       primary: true,
       slot: 1,
       department: "general",
-      displayNumber: "+1 711-091-5975",
+      displayNumber: "+1 711-249-4712",
       verifiedName: "Qorlune",
       nameStatus: "APPROVED",
       quality: "GREEN",
