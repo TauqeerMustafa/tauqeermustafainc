@@ -183,8 +183,6 @@ const STATUS_RANK: Record<string, number> = { sent: 1, delivered: 2, read: 3 };
 
 export async function updateMessageStatus(id: string, status: string): Promise<boolean> {
   const kv = getKV();
-  if (!kv) return false;
-
   const messages = await getMessages();
   const target = messages.find((m) => m.id === id);
   if (!target) return false;
@@ -194,7 +192,15 @@ export async function updateMessageStatus(id: string, status: string): Promise<b
   if (!advances) return false;
 
   target.status = status;
-  await kv.set(KEYS.messages, messages);
+  writeFallbackMessages(messages);
+
+  if (kv) {
+    try {
+      await kv.set(KEYS.messages, messages);
+    } catch (err) {
+      console.error("[wa-store] KV set failed during status update:", err);
+    }
+  }
   return true;
 }
 
